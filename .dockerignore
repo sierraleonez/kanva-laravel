@@ -1,0 +1,10 @@
+.git
+.env
+node_modules
+vendor
+public/build
+database/*.sqlite*
+storage/logs/*.log
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
